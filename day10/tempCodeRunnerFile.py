@@ -1,0 +1,1 @@
+ entry=int(input("LOGIN(1) or REGISTER(2): "))

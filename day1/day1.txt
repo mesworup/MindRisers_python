@@ -1,0 +1,16 @@
+# open terminal: ctrl + `
+
+# run program: python path_of_file
+
+# variable def cases:
+    snake case:
+        my_variable
+
+    camel case:
+        my_variable
+
+    pascal case:
+        my_variable
+
+# comment: shift + # or ctrl + /
+
